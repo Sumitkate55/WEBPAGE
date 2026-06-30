@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sahil Gore | Cinematic Portfolio Experience</title>
+  
+  <!-- Meta Tags for SEO -->
+  <meta name="description" content="Welcome to the digital cinematic experience of Sahil Gore, Video Editor, Videographer, Content Creator and DOP. Experience storytelling through motion.">
+  <meta name="keywords" content="Sahil Gore, Video Editor, Videographer, DOP, Content Creator, DaVinci Resolve, Premiere Pro, Film Portfolio, Cinematic Storyteller">
+  <meta name="author" content="Sahil Gore">
+  
+  <!-- Open Graph / Social Media -->
+  <meta property="og:title" content="Sahil Gore | Cinematic Portfolio Experience">
+  <meta property="og:description" content="Explore a digital cinematic experience of storytelling, editing artistry, and video creation.">
+  <meta property="og:type" content="website">
+  
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Ambient audio hum toggle -->
+  <audio id="ambient-hum" loop src="https://assets.mixkit.co/music/preview/mixkit-serene-view-1779.mp3" volume="0.15"></audio>
+  <audio id="shutter-sound" src="https://assets.mixkit.co/active_storage/sfx/1762/1762-84.wav"></audio>
+
+  <!-- CINEMATOGRAPHIC LOADING EXPERIENCE -->
+  <div class="loader-container" id="loader">
+    <div class="loader-viewfinder"></div>
+    <div class="loader-metrics">
+      <span><span class="rec-dot"></span>REC</span>
+      <span id="loader-battery">BATT 99%</span>
+      <span>24 FPS</span>
+      <span>F1.8</span>
+      <span>ISO 400</span>
+      <span>00:00:00:00</span>
+    </div>
+    <div class="loader-title-wrapper">
+      <h1 class="loader-title">SAHIL GORE</h1>
+      <p class="loader-subtitle">Digital Cinematic Experience</p>
+      <div class="loader-progress-bar">
+        <div class="loader-progress" id="loader-progress"></div>
+      </div>
+      <button class="loader-btn" id="enter-btn">Engage Playback</button>
+    </div>
+  </div>
+
+  <!-- FLOATING NAVIGATION BAR -->
+  <nav class="floating-nav" id="main-nav">
+    <a href="#hero" class="nav-link active">Reel</a>
+    <a href="#pillars" class="nav-link">Pillars</a>
+    <a href="#showcase" class="nav-link">Film Roll</a>
+    <a href="#grading" class="nav-link">Resolve</a>
+    <a href="#bts" class="nav-link">BTS</a>
+    <a href="#credits" class="nav-link">Credits</a>
+  </nav>
+
+  <!-- SCENE 1: THE VIEWFINDER HERO -->
+  <header class="scene viewfinder-hero" id="hero">
+    <!-- Widescreen letterbox crop overlays -->
+    <div class="viewfinder-letterbox top" id="letterbox-top"></div>
+    <div class="viewfinder-letterbox bottom" id="letterbox-bottom"></div>
+    
+    <!-- Hero Video Background (Sahil's Real Video - Mountain God Rays) -->
+    <video class="hero-video-bg" autoplay loop muted playsinline id="hero-video">
+      <source src="assets/vid_6861.mov" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+
+    <!-- Simulated Viewfinder lines & borders -->
+    <div class="viewfinder-overlay">
+      <div class="viewfinder-data">
+        <span>TC 00:01:24:12</span>
+        <span>2.39:1 CINEMATIC</span>
+        <span id="hero-lens">24mm</span>
+      </div>
+      
+      <!-- Safe Area Corner markers -->
+      <div class="corner-marker corner-top-left"></div>
+      <div class="corner-marker corner-top-right"></div>
+      <div class="viewfinder-crosshair"></div>
+      <div class="corner-marker corner-bottom-left"></div>
+      <div class="corner-marker corner-bottom-right"></div>
+
+      <!-- Hero Bottom Section -->
+      <div class="hero-meta-bottom">
+        <div class="hero-title-container">
+          <span class="section-label">01 // CREATIVE DOP & EDITOR</span>
+          <h2 class="hero-title">
+            <span>SAHIL GORE</span>
+            <span class="hollow">STORYTELLER</span>
+          </h2>
+          <div class="hero-tags">
+            <span>Videographer</span>
+            <span>Landscape DOP</span>
+            <span>Content Creator</span>
+          </div>
+        </div>
+
+        <!-- Sound controller -->
+        <button class="sound-toggle-btn" id="sound-btn" aria-label="Toggle sound experience" title="Toggle audio hum">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-volume-x" id="volume-icon-mute"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><line x1="22" x2="16" y1="9" y2="15"/><line x1="16" x2="22" y1="9" y2="15"/></svg>
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-volume-2" id="volume-icon-play" style="display:none;"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- SCENE 2: REWORKED EDITORIAL STORYTELLING GRID -->
+  <section class="scene pillars-section" id="pillars">
+    <div class="pillars-grid">
+      
+      <!-- Left side: Philosophy Statement & Live Viewport -->
+      <div class="pillars-content-left">
+        <span class="section-label">02 // CREATIVE PILLARS</span>
+        <h2 class="pillars-statement">LIGHT DICTATES THE MOOD.<br><span>MOTION SHAPES THE STORY.</span></h2>
+        
+        <p class="pillars-desc">
+          Every frame is a canvas painted with natural light. Sahil Gore captures the visceral beauty of the world—from waves crashing on silent shores to sunbeams slicing through storm-laden peaks—and cuts them with poetic rhythm.
+        </p>
+        
+        <!-- Interactive Viewport -->
+        <div class="pillars-viewport">
+          <span class="viewport-overlay-lens">RESOLVE 18 / PROXIES</span>
+          <video id="pillars-video" autoplay loop muted playsinline>
+            <source src="assets/vid_6441.mov" type="video/mp4">
+          </video>
+        </div>
+      </div>
+      
+      <!-- Right side: Asymmetrical Stack of Directorial Specialties -->
+      <div class="pillars-stack-right">
+        
+        <!-- Pillar Card 1 -->
+        <div class="pillar-card active" data-video="assets/vid_6441.mov">
+          <span class="pillar-num">01 / GOLDEN GEOMETRY</span>
+          <h3 class="pillar-title">Anamorphic Light</h3>
+          <p class="pillar-body">
+            Sculpting visual layouts with the low-angled warmth of the setting sun, framing rolling ocean shores, sunbeams, and twilight mountain reservoirs.
+          </p>
+        </div>
+        
+        <!-- Pillar Card 2 -->
+        <div class="pillar-card" data-video="assets/streets.mp4">
+          <span class="pillar-num">02 / DYNAMIC TEMPO</span>
+          <h3 class="pillar-title">Rhythmic Cuts</h3>
+          <p class="pillar-body">
+            Aligning swift frame transitions, vertical movements, and visual syncs to sound cues, amplifying the pacing of street and campus culture.
+          </p>
+        </div>
+        
+        <!-- Pillar Card 3 -->
+        <div class="pillar-card" data-video="assets/vid_6564.mov">
+          <span class="pillar-num">03 / FINISHING ROOM</span>
+          <h3 class="pillar-title">Color Harmony</h3>
+          <p class="pillar-body">
+            Grading footage with rich shadows and warm, glowing highlight roll-offs inside DaVinci Resolve Studio to preserve organic sunset hues.
+          </p>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SCENE 3: SIMPLIFIED SNAP-SCROLL FILM ROLL SHOWCASE -->
+  <section class="scene showcase-outer" id="showcase">
+    <div class="filmstrip-row-layout">
+      <div class="filmstrip-info-header">
+        <span class="section-label">03 // FILM ROLL WORK</span>
+        <h2 class="section-title">SELECTED EXPERIENCE</h2>
+      </div>
+
+      <!-- Natively smooth snap scrolling filmroll track -->
+      <div class="filmstrip-track" id="filmstrip-track">
+        
+        <!-- Film Frame 1: Ye Jo Gehre (Tripod Poetry) -->
+        <article class="film-frame">
+          <div class="frame-still-container">
+            <video src="assets/poetry.mp4" loop muted playsinline autoplay></video>
+          </div>
+          <div class="frame-body">
+            <div class="frame-header">
+              <h3 class="frame-title">YE JO GEHRE</h3>
+            </div>
+            <p class="frame-desc">A meditative visual poem captured along mountain ridges at sunset. An exploration of silence, vast horizons, and personal reflection.</p>
+            <div class="frame-meta">
+              <span>ROLE: <strong>DOP & Editor</strong></span>
+              <span>CAMERA: <strong>iPhone 17 Pro</strong></span>
+              <span>LENS: <strong>24mm Main</strong></span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Film Frame 2: Golden Shorelines (Birds Shore) -->
+        <article class="film-frame">
+          <div class="frame-still-container">
+            <video src="assets/vid_6564.mov" loop muted playsinline autoplay></video>
+          </div>
+          <div class="frame-body">
+            <div class="frame-header">
+              <h3 class="frame-title">GOLDEN SHORELINES</h3>
+            </div>
+            <p class="frame-desc">An artistic study of silhouettes and reflections on wet sand during the final minutes of sunset. Capturing ocean birds at the tide line.</p>
+            <div class="frame-meta">
+              <span>ROLE: <strong>Director of Photography</strong></span>
+              <span>CAMERA: <strong>iPhone 17 Pro</strong></span>
+              <span>LENS: <strong>120mm Telephoto</strong></span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Film Frame 3: Crepuscular Rays (God Rays Reservoir) -->
+        <article class="film-frame">
+          <div class="frame-still-container">
+            <video src="assets/vid_6861.mov" loop muted playsinline autoplay></video>
+          </div>
+          <div class="frame-body">
+            <div class="frame-header">
+              <h3 class="frame-title">CREPUSCULAR RAYS</h3>
+            </div>
+            <p class="frame-desc">High-contrast footage capturing heavy storm clouds parting to release dramatic beams of light over a mountain reservoir.</p>
+            <div class="frame-meta">
+              <span>ROLE: <strong>Cinematographer</strong></span>
+              <span>CAMERA: <strong>iPhone 17 Pro</strong></span>
+              <span>LENS: <strong>24mm Main</strong></span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Film Frame 4: Dil Aakhir Tu Kyun (Mountain Poetry Reel) -->
+        <article class="film-frame">
+          <div class="frame-still-container">
+            <video src="assets/campus_wrap.mp4" loop muted playsinline autoplay></video>
+          </div>
+          <div class="frame-body">
+            <div class="frame-header">
+              <h3 class="frame-title">DIL AAKHIR TU KYUN</h3>
+            </div>
+            <p class="frame-desc">A poetic cinematic reel captured along mountain slopes. Melancholic Hindi lyrics overlay a slow sunset panning shot, capturing deep emotion.</p>
+            <div class="frame-meta">
+              <span>ROLE: <strong>DOP & Editor</strong></span>
+              <span>CAMERA: <strong>iPhone 17 Pro</strong></span>
+              <span>LENS: <strong>24mm Main</strong></span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Film Frame 5: Twilight Serenity -->
+        <article class="film-frame">
+          <div class="frame-still-container">
+            <video src="assets/vid_6977.mov" loop muted playsinline autoplay></video>
+          </div>
+          <div class="frame-body">
+            <div class="frame-header">
+              <h3 class="frame-title">TWILIGHT SERENITY</h3>
+            </div>
+            <p class="frame-desc">A peaceful wide-angle look at mountain reflections on a lake surface during the purple twilight hour.</p>
+            <div class="frame-meta">
+              <span>ROLE: <strong>DOP & Colorist</strong></span>
+              <span>CAMERA: <strong>iPhone 17 Pro</strong></span>
+              <span>LENS: <strong>13mm Ultra Wide</strong></span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SCENE 4: COLOR GRADE SIMULATOR -->
+  <section class="scene grading-section" id="grading">
+    <!-- Color grading Resolve simulator container using Sahil's suit photo -->
+    <div class="grading-grid">
+      <div class="grading-text-content">
+        <span class="section-label">04 // RESOLVE STUDIO</span>
+        <h2 class="section-title" style="margin-bottom: 25px;">DAVINCI RESOLVE SIMULATOR</h2>
+        <p style="color: var(--text-secondary); line-height: 1.7; font-weight: 300;">
+          Drag the center handle to preview the color grading nodes applied to Sahil's studio portrait. See the flat, desaturated Log capture on the left vs. the final sunset-gold graded Rec.709 presentation on the right.
+        </p>
+        <ul class="grading-features-list">
+          <li><strong>LOG PROFILE:</strong> Flat contrast curve, desaturated skin tones, open shadow details</li>
+          <li><strong>SUNSET GOLD:</strong> Saturated warm gold highlights, deep obsidian shadows, rich contrast</li>
+          <li><strong>SOFTWARE:</strong> DaVinci Resolve Studio 18 color nodes</li>
+        </ul>
+      </div>
+
+      <!-- Drag simulator widget -->
+      <div class="grading-interactive-container" id="grading-slider-container">
+        <!-- Log image (Desaturated via CSS Log filter) -->
+        <img class="grading-layer-ungraded" src="assets/sahil_suit.jpg" alt="Log footage ungraded portrait">
+        <!-- Graded image (Rich contrast) -->
+        <img class="grading-layer-graded" id="graded-image" src="assets/sahil_suit.jpg" alt="Graded video portrait">
+        
+        <!-- UI Labels -->
+        <div class="grading-label log">FLAT LOG</div>
+        <div class="grading-label rec709">RESOLVE GRADE</div>
+
+        <!-- Split bar and handle -->
+        <div class="grading-slider-bar" id="slider-bar">
+          <div class="grading-slider-handle">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevrons-left-right"><path d="m8 17-5-5 5-5"/><path d="m16 17 5-5-5-5"/></svg>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCENE 5: PRODUCTION LOGS BEHIND THE SCENES -->
+  <section class="scene bts-section" id="bts">
+    <div class="bts-gallery-container">
+      <div class="bts-gallery-title">
+        <span class="section-label">05 // PRODUCTION LOGS</span>
+        <h2 class="section-title">BEHIND THE SCENES</h2>
+      </div>
+      
+      <div class="bts-collage-grid">
+        <!-- BTS Grid Item 1 (Wide Video: Mountain god rays) -->
+        <div class="bts-item bts-item-large-1">
+          <video src="assets/vid_6861.mov" loop muted playsinline autoplay></video>
+          <div class="bts-caption">ON SET // MOUNTAIN SUNBEAMS</div>
+        </div>
+        
+        <!-- BTS Grid Item 2 (Tall Photo: Sahil metro portrait) -->
+        <div class="bts-item bts-item-large-2 bts-metro-portrait">
+          <img src="assets/sahil_metro.jpg" alt="Sahil Gore metro train portrait" loading="lazy">
+          <div class="bts-caption">PRODUCTION LOG // METRO PORTRAIT</div>
+        </div>
+
+        <!-- BTS Grid Item 3 (Tall Video: Close sunset sun) -->
+        <div class="bts-item bts-item-large-2">
+          <video src="assets/vid_6733.mov" loop muted playsinline autoplay></video>
+          <div class="bts-caption">CINEMATOGRAPHY // SUNSET ZOOM</div>
+        </div>
+
+        <!-- BTS Grid Item 4 (Standard Video: Sunset hills) -->
+        <div class="bts-item">
+          <video src="assets/vid_5412.mov" loop muted playsinline autoplay></video>
+          <div class="bts-caption">LOCATIONS // SUNSET HILLS</div>
+        </div>
+
+        <!-- BTS Grid Item 5 (Standard Video: Grass swaying) -->
+        <div class="bts-item">
+          <video src="assets/vid_5551.mov" loop muted playsinline autoplay></video>
+          <div class="bts-caption">FOCUS RACK // DUSK GRASS</div>
+        </div>
+
+        <!-- BTS Grid Item 6 (Wide Video: Twilight lake reservoir) -->
+        <div class="bts-item bts-item-full-width">
+          <video src="assets/vid_6977.mov" loop muted playsinline autoplay></video>
+          <div class="bts-caption">AMBIENT SHOT // TWILIGHT RESERVOIR</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCENE 5: FILM END CREDITS FOOTER -->
+  <footer class="scene end-credits-section" id="credits">
+    <!-- Cinematic grain overlay -->
+    <div class="film-grain-overlay"></div>
+
+    <div class="credits-roll" id="credits-roll">
+      <div class="credit-row">
+        <div class="credit-role">Directed By</div>
+        <div class="credit-name">Sahil Gore</div>
+      </div>
+      <div class="credit-row">
+        <div class="credit-role">Cinematography</div>
+        <div class="credit-name">Sahil Gore</div>
+      </div>
+      <div class="credit-row">
+        <div class="credit-role">Lead Editor</div>
+        <div class="credit-name">Sahil Gore</div>
+      </div>
+      <div class="credit-row">
+        <div class="credit-role">Content Strategy</div>
+        <div class="credit-name">Sahil Gore</div>
+      </div>
+      <div class="credit-row">
+        <div class="credit-role">Instagram</div>
+        <div class="credit-name"><a href="https://instagram.com/sahil_gore_07" target="_blank" rel="noopener">@sahil_gore_07</a></div>
+      </div>
+      <div class="credit-row">
+        <div class="credit-role">Software suite</div>
+        <div class="credit-name">Resolve / Premiere / VN</div>
+      </div>
+    </div>
+
+    <h2 class="credits-closing">LET'S FILM A MASTERPIECE</h2>
+    <p class="credits-closing-sub">CREATIVE BRIEF SUBMISSION</p>
+
+    <!-- Formspree contact brief box -->
+    <div class="creative-brief-box">
+      <form class="brief-form" id="contact-form" action="https://formspree.io/f/xrewajda" method="POST">
+        <div class="form-row">
+          <div class="form-group">
+            <input type="text" id="client-name" name="Brand-or-Director" class="form-input" placeholder=" " required>
+            <label for="client-name" class="form-label">DIRECTOR / BRAND NAME</label>
+          </div>
+          <div class="form-group">
+            <input type="email" id="client-email" name="Email" class="form-input" placeholder=" " required>
+            <label for="client-email" class="form-label">EMAIL ADDRESS</label>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <input type="text" id="project-type" name="Project-Type" class="form-input" placeholder=" ">
+            <label for="project-type" class="form-label">PROJECT TYPE (e.g., Nature, Music Video)</label>
+          </div>
+          <div class="form-group">
+            <input type="text" id="budget-range" name="Timeline" class="form-input" placeholder=" ">
+            <label for="budget-range" class="form-label">ESTIMATED TIMELINE</label>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <textarea id="project-desc" name="Brief" class="form-input" rows="3" placeholder=" " required style="resize: none;"></textarea>
+          <label for="project-desc" class="form-label">CREATIVE BRIEF / TREATMENT IDEA</label>
+        </div>
+
+        <button type="submit" class="brief-submit-btn">
+          <span>Submit Project Brief</span>
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-send-horizontal"><path d="M3.714 20.803c-.934.39-1.921-.497-1.637-1.464l1.83-6.275A2 2 0 0 1 5.8 11.666l6.634-1.66c.451-.113.451-.76 0-.872L5.8 7.474a2 2 0 0 1-1.894-1.398L2.077 3.8A1.25 1.25 0 0 1 3.75 2.338l18.423 8.358c.843.382.843 1.582 0 1.964L3.714 20.803z"/></svg>
+        </button>
+      </form>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="app.js"></script>
+</body>
+</html>
